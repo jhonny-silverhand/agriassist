@@ -1,0 +1,5 @@
+{
+  "name": "AgriAssist",
+  "description": "A gardening assistant app that identifies products from photos, provides pricing details, and offers AI chat support in English and Marathi.",
+  "requestFramePermissions": ["camera"]
+}
